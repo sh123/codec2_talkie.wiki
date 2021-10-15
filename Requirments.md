@@ -1,4 +1,3 @@
-# Requirements
 - Android 7.0 (API 24) or higher
   - Application could also be used with your Android network radio, such as Inrico TM-7, apk just needs to be installed over USB, see [Discussion](https://github.com/sh123/codec2_talkie/issues/4)
 - Android 5.0, 5.1, 6.0 (API 21, 22, 23)
