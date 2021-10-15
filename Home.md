@@ -1,1 +1,1 @@
-Welcome to the codec2_talkie wiki!
+Hello and welcome to the Codec2 Walkie-Talkie wiki!
