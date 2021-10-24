@@ -21,7 +21,7 @@
     - Enable/disable echo/loopback test mode
     - Enable/disable RX/TX recorder
   - **TNC parameters**
-    - Change default baud rate for USB port
+    - Change USB serial port settings (baud rate, bits, parity, DTR, RTS)
     - Set default Bluetooth device for automatic connectivity on startup
     - Enable KISS over TCP/IP, when enabled USB and Bluetooth connectivity is disabled
       - Set TCP/IP parameters: IP address, port number, number of re-reconnect retries and delay between connect re-tries
