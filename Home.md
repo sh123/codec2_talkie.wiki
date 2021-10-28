@@ -1,6 +1,6 @@
 **Turn your Android phone into real VHF/UHF Walkie-Talkie (requires additional digital radio modem).**
 
-![alt text](https://raw.githubusercontent.com/sh123/codec2_talkie/5580111bce4b4eda082cee3de5da9788809ed854/images/diagram.png)
+![alt text](https://raw.githubusercontent.com/sh123/codec2_talkie/images/diagram.png)
 
 ![alt text](https://raw.githubusercontent.com/sh123/codec2_talkie/5580111bce4b4eda082cee3de5da9788809ed854/images/screenshot.png)
 ![alt text](https://raw.githubusercontent.com/sh123/codec2_talkie/5580111bce4b4eda082cee3de5da9788809ed854/images/screenshot_settings.png)
