@@ -34,6 +34,16 @@
     - Enable/Disable KISS extensions for radio module control and signal levels (modem must support them to work correctly!)
       - Set radio parameters (frequency, bandwidth, spreading factor, coding rate, power, sync word, crc checksum enable/disable)
       - Send reboot command to the modem
+  - **AX.25/APRS**
+    - Enable/Disable AX.25/APRS
+    - Enable/Disable voice over AX.25 (VoAX.25)
+    - Set your callsign (without SSID)
+    - Set your callsign SSID
+    - Set APRS digi path, comma separated (e.g. WIDE1-1)
+    - Set APRS symbol
+    - Set comment included into position report
+    - Configure location settings (location source, location packet format, update time and distance, etc)
+    - Configure privacy settings (such as position ambiguity, send or not altitude, speed and course)
 - **Recording player**, simple Voicemail style player, which allows TX/RX recording playback and removal
   - Click on recording starts playback
   - Long click on recording removes it
