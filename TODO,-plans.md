@@ -1,3 +1,2 @@
 - Investigate support for other protocols over KISS
-  - AX.25 protocol support, voice over AX.25 (VoAX.25), APRS UI frames so application could be used for APRS and DV simultaneously
   - [M17 Project](https://m17project.org) protocol support, including possible gating to [M17 reflectors](https://m17project.org/reflector/) on modem side
