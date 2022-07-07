@@ -10,7 +10,7 @@
 - **S-meter**, displayed only when KISS extensions are enabled and modem is able to send signal level information
 - **Parrot mode**, received voice will be digirepated in addition to playback through the speaker
 - **KISS buffered mode**, non-real time, playback will start only after all speech is received, use when modem bit rate is lower than Codec2 bit rate to avoid gaps during playback at the cost of longer receiving delay before playback
-- **APRS tracker**, send/receive your position and messages over APRS
+- **APRS tracker** (manual/periodic/smart beaconing), send/receive your position and messages over APRS, send single position report, start/stop tracking
 - **Voice over AX.25**, send/receive Codec2 speech inside AX.25 protocol, this enables meta information including such as source and target callsign when send or transmit audio
 - **Preferences**, allow to modify default parameters
   - **Application Settings**
@@ -53,3 +53,5 @@
     - Remove all items
     - Stop current playback
     - Play all recordings sequentially
+- **APRS raw log**, show all incoming and outgoing APRS packets (except voice)
+  - Click on "Clear" to remove all log lines
