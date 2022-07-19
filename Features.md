@@ -60,3 +60,6 @@
     - Play all recordings sequentially
 - **APRS raw log**, show all incoming and outgoing APRS packets (except voice)
   - Click on "Clear" to remove all log lines
+- **APRS messages**, show all message groups, clicking on the group will open message list
+  - Click on "Delete all" to remove all messages and all groups
+  - Long click on the message group to remove that group only
