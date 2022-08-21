@@ -53,6 +53,10 @@
     - Configure location settings (location source, location packet format, update time and distance, etc)
     - Configure privacy settings (such as position ambiguity, send or not altitude, speed and course)
     - Enable/disable APRS/AX.25 packet digirepeating, when enabled packets will be received **and** digirepeated
+    - Enable/disable APRS-IS gating
+      - Enable/Disable TX gate
+      - Enable/Disable RX gate
+      - Set APRS-IS filter, pass code, etc.
 - **Recording player**, simple Voicemail style player, which allows TX/RX recording playback and removal
   - Click on recording starts playback
   - Long click on recording removes it
