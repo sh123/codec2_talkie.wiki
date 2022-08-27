@@ -72,3 +72,4 @@
   - Click on "Delete all" to remove all messages and all groups
   - Long click on the message group to remove that group only
   - Click on the message group to open list of messages to that group with send button
+- **APRS map**, show station positions on the map
