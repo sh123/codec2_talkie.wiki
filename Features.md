@@ -74,3 +74,4 @@
   - Click on the message group to open list of messages to that group with send button
 - **APRS map**, show station positions on the map
   - Select "Rotate map with compass" from menu to rotate map together with the compass
+  - Click on map item to show details
