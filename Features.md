@@ -65,7 +65,7 @@
     - Stop current playback
     - Play all recordings sequentially
 - **APRS raw log**, show all incoming and outgoing APRS packets (except voice)
-  - Click on "Clear" to remove all log lines
+  - Go to "Clear log" to perform old data removal, cleanup all logs or older than given number of hours or days
   - Click on "View stations" to see station groups with the log from particular station
   - Click on the log entry to show log lines for that particular station
 - **APRS messages**, show all message groups, clicking on the group will open message list
@@ -73,3 +73,4 @@
   - Long click on the message group to remove that group only
   - Click on the message group to open list of messages to that group with send button
 - **APRS map**, show station positions on the map
+  - Select "Rotate map with compass" from menu to rotate map together with the compass
