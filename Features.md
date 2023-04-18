@@ -45,6 +45,7 @@
   - **AX.25/APRS**
     - Enable/Disable AX.25/APRS
     - Enable/Disable voice over AX.25 (VoAX.25), enable to send speech frames inside AX.25 packets
+    - Enable/Disable text packet mode, when enabled will send text packets prefixed with 0x3c,0xff,0x01 compatible with [LoRa_APRS_iGate](https://github.com/lora-aprs/LoRa_APRS_iGate) gateway 
     - Set your callsign (without SSID)
     - Set your callsign SSID
     - Set APRS digi path, comma separated (e.g. WIDE1-1)
